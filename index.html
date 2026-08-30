@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Clarity Coach</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 AI Clarity Coach</h1>
+
+    <label for="goal">🎯 Career Goal:</label>
+    <textarea id="goal" placeholder="e.g. Become a backend developer"></textarea>
+
+    <h3>📋 Your Skills</h3>
+    <input type="text" id="languages" placeholder="Languages (e.g. Python)" />
+    <input type="text" id="dsa" placeholder="DSA Experience (e.g. Beginner)" />
+    <input type="text" id="projects" placeholder="Projects (e.g. Portfolio site)" />
+
+    <button id="generate">Generate My Plan</button>
+
+    <div id="loading" style="display: none;">⏳ Generating...</div>
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
